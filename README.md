@@ -21,7 +21,6 @@
 
 ```bash
 git clone <repo-url>
-cd fak3
 ./start.sh
 ```
 
